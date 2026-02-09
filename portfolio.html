@@ -1,129 +1,45 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DependableDoumiya - Portfolio</title>
-    <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-
-      body {
-        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-        line-height: 1.6;
-        color: #333;
-      }
-
-      header {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        color: white;
-        padding: 2rem;
-        text-align: center;
-      }
-
-      header h1 {
-        font-size: 2.5rem;
-        margin-bottom: 0.5rem;
-      }
-
-      header p {
-        font-size: 1.1rem;
-        opacity: 0.9;
-      }
-
-      nav {
-        background: #333;
-        padding: 1rem;
-        text-align: center;
-      }
-
-      nav a {
-        color: white;
-        text-decoration: none;
-        margin: 0 1.5rem;
-        font-weight: 500;
-      }
-
-      nav a:hover {
-        color: #667eea;
-      }
-
-      main {
-        max-width: 1000px;
-        margin: 2rem auto;
-        padding: 0 2rem;
-      }
-
-      section {
-        margin-bottom: 3rem;
-      }
-
-      section h2 {
-        color: #667eea;
-        margin-bottom: 1rem;
-        border-bottom: 2px solid #667eea;
-        padding-bottom: 0.5rem;
-      }
-
-      footer {
-        background: #333;
-        color: white;
-        text-align: center;
-        padding: 2rem;
-        margin-top: 3rem;
-      }
-    </style>
-  </head>
-  <body>
-    <header>
-      <h1>DependableDoumiya</h1>
-      <p>Software Developer & Technology Enthusiast</p>
-    </header>
-
+    <title>Doumiya's Website</title>
+    <link rel="stylesheet"
+    href="style.css"/>
+</head>
+<body>
+  
+  <div id="all-contents">
     <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+      <h1>Doumiya's Amazing website</h1>
+      <ul id="nav-ul">
+        <li class="nav-li">
+          <a href="index.html">Home</a>
+         
+        </li>
+        <li class="nav-li">
+          <a href="portfolio.html">portfolio</a>
+        </li>
+      </ul>
+      </nav>
+
     </nav>
-
     <main>
-      <section id="about">
-        <h2>About Me</h2>
-        <p>
-          Welcome to my portfolio. I'm a passionate developer focused on
-          creating reliable and scalable solutions.
-        </p>
-      </section>
+      <div class="content">
+        <h1>Porfolio</h1>
+        <ul id="portfolio">
+          <li>
+            <a href="fsd-projects/platformer/">Platformer: A cannon-dodging adventure game for Halleb0t</a>
+          </li>
+          <li>
+            <a href="fsd-projects/bouncing-box/">Bouncing box: A fun introduction to web game development</a>
+          </li>
+          <li>
+            <a href="fsd-projects/circularity/">Circularity: A poetic motion experimant with circless</a>
+          </li>
 
-      <section id="projects">
-        <h2>Projects</h2>
-        <p>My project showcase coming soon...</p>
-      </section>
-
-      <section id="skills">
-        <h2>Skills</h2>
-        <p>
-          Experienced in web development, programming, and software engineering.
-        </p>
-      </section>
-
-      <section id="contact">
-        <h2>Contact</h2>
-        <p>
-          Get in touch on GitHub:
-          <a href="https://github.com/DependableDoumiya"
-            >github.com/DependableDoumiya</a
-          >
-        </p>
-      </section>
+        </ul>
+      </div>
     </main>
 
-    <footer>
-      <p>&copy; 2026 DependableDoumiya. All rights reserved.</p>
-    </footer>
-  </body>
-</html>
+   </div>
+</body>
+ </html>
