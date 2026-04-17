@@ -27,15 +27,24 @@ $(function () {
     //////////////////////////////////
 
     // TODO 1 - Enable the Grid
-    // toggleGrid();
+     toggleGrid();
 
 
     // TODO 2 - Create Platforms
+    createPlatform(500, 0, 20, 290);
+    createPLatform(1350, 400, 50 ,50, "red");
+    createPlatform(500, 300, 200, 20, "black")
+    createPlatform(100, 20, 10, 10, "lime")
+    createPlatform(600, 50, 290, 0, "orange")
 
 
 
 
     // TODO 3 - Create Collectables
+    createCollectable("steve", 1350, 50)
+    createCollectable("diamond", 200, 170, 0.5, 0.7)
+    createCollectable("database", 1250, 180, 0.6, 0.9)
+    
 
 
 
