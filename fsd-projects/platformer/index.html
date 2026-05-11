@@ -1,20 +1,27 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <meta charset="UTF-8" />
-    <title>platformer</title>
-    <link href="platformer.css" rel="stylesheet" />
-    <script src="https://code.jquery.com/jquery-3.1.0.js"></script>
-    <script src="setup.js"></script>
+<head>
+    <title>Platformer Game</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="platformer.css">
+    <!-- Using a direct link for jQuery to avoid 404s -->
+    <script src="https://jquery.com"></script>
+    <!-- Relative path to runtime -->
+    <script src="runtime/runtime.js"></script>
+</head>
+<body>
+    <div id="main">
+        <canvas id="canvas" width="1400" height="750"></canvas>
+    </div>
+    
+    <div id="assets" style="display:none;">
+        <img id="player" src="img/halle.png">
+        <img id="projectile" src="img/projectile.png">
+        <img id="cannon" src="img/cannon.png">
+    </div>
+
+    <!-- Relative paths to your scripts -->
     <script src="helpers.js"></script>
     <script src="platformer.js"></script>
-  </head>
-
-  <body id="body">
-    <canvas id="canvas" width="1400" height="750"></canvas>
-    <img id="cannon" src="images/cannon.png" />
-    <img id="player" src="images/halle.png" />
-    <img id="projectile" src="images/projectile.png" />
-    <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Test.svg" />
-  </body>
+</body>
 </html>
